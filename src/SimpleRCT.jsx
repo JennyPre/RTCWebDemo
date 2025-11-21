@@ -197,7 +197,7 @@ export default function WebRTCWithServer() {
         maxWidth: '1400px',
         margin: '0 auto'
       }}>
-        <h1 style={{marginBottom: '1rem', fontSize: '2rem'}}>WebRTC with Signaling Server</h1>
+        <h1 style={{marginBottom: '1rem', fontSize: '2rem'}}>WebRTC Webcam Stream</h1>
 
         <div style={{
           background: 'rgba(0,0,0,0.3)',
@@ -249,21 +249,12 @@ export default function WebRTCWithServer() {
             <button onClick={startCamera} className={styles.primaryButton}>
                 <Video size={20}/>Start Camera</button>
 
-        </div>
-
-
-        {/* Controls */}
-        <div style={{
-          background: 'rgba(0,0,0,0.3)',
-          padding: '2rem',
-          borderRadius: '0.5rem'
-        }}>
-
-
           <div style={{
             display: 'grid',
             gridTemplateColumns: '1fr auto',
-            gap: '1rem'
+            gap: '1rem',
+            paddingTop: '2rem',
+            borderRadius: '0.5rem'
           }}>
             <input
               className={styles.formStyle}
@@ -282,24 +273,12 @@ export default function WebRTCWithServer() {
               <Users size={20} />{currentRoom ? 'In Room' : 'Join Room'}</button>
 
         {/* TODO: implement this button */}
-            <button
+            {/* <button
               className={styles.primaryButton}
               onClick={joinRoom}>
-            <Video size={20}/>TODO implemnt color change</button>
+            <Video size={20}/>color change</button> */}
 
           </div>
-        </div>
-
-        {/* Instructions */}
-        <div className= {styles.contextArea}>
-          <h2 style={{marginBottom: '1rem'}}>How To</h2>
-          <ol style={{lineHeight: '1.8'}}>
-            <li><strong>Start server:</strong> cd server && npm start (port 3001)</li>
-            <li><strong>both tabs:</strong>"Start Camera"</li>
-            <li><strong>both tabs:</strong> Enter same room ID (e.g. "123")</li>
-            <li><strong>both tabs:</strong> "Join Room"</li>
-            <li>video will connect automatically via server</li>
-          </ol>
         </div>
       </div>
     </div>
