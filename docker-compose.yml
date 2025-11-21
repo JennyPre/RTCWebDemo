@@ -1,0 +1,12 @@
+version: '3'
+services:
+  react-app:
+    image: node:20
+    working_dir: /app
+    volumes:
+      - .:/app
+    ports:
+      - "5173:5173"
+    command: sh -c "npm install && npm run dev -- --host"
+    stdin_open: true
+    tty: true
